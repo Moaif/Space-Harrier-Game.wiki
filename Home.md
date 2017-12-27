@@ -26,12 +26,12 @@ On this game, you have to avoid/destroy all obstacles comming to you, if you des
 ### Game Features implemented
 
 - All player actions
-- Level 1
-- Level 3
+- Level 1 [More info](https://github.com/Moaif/Space-Harrier-Game/wiki/Levels#level-1)
+- Level 3 [More info](https://github.com/Moaif/Space-Harrier-Game/wiki/Levels#level-3)
 - Intro
 - Menu
-- Level enemies actions
-- Level bosses
+- Level enemies actions [More info](https://github.com/Moaif/Space-Harrier-Game/wiki/Enemies#basic-enemies)
+- Level bosses [More info](https://github.com/Moaif/Space-Harrier-Game/wiki/Enemies#bosses)
 - Shadows
 - Scroller 2 layers background
 - Lateral and vertical moving floor
@@ -53,6 +53,8 @@ On this game, you have to avoid/destroy all obstacles comming to you, if you des
 - Write Scoreboard in Json
 - Hierarchy based classes
 - Deltatime usage
+
+[More code info](https://github.com/Moaif/Space-Harrier-Game/wiki/Code)
 
 ## Download
 
