@@ -1,1 +1,1 @@
-In this section we will explain all enemies in the game, and their actions
+In this section I will explain all enemies in the game, and their actions
