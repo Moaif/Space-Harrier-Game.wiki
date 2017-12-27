@@ -1,0 +1,7 @@
+* [Space Harrier Game Wiki](https://github.com/Moaif/Zork-Game/wiki#Space Harrier Wiki)  
+  * [Objective](https://github.com/Moaif/Space-Harrier-Game/wiki#objective)  
+  * [Game Info](https://github.com/Moaif/Space-Harrier-Game/wiki#game-info)  
+  * [How to play](https://github.com/Moaif/Space-Harrier-Game/wiki#how-to-play)  
+  * [Video](https://github.com/Moaif/Space-Harrier-Game/wiki#video)  
+  * [Features](https://github.com/Moaif/Space-Harrier-Game/wiki#features)  
+  * [Download](https://github.com/Moaif/Space-Harrier-Game/wiki#download)  
