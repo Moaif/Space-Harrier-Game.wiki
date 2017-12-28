@@ -1,1 +1,0 @@
-In this section I will explain all significative  problems that appeared during the proyect
