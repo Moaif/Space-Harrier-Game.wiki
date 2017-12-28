@@ -3,7 +3,7 @@ In this section I will explain all enemies in the game, and their actions
 ## Basic Enemies
 
 ### Drone
-This enemy is the first one in the game, he will have 2 main actions, move and shoot, some patrols just move around the screen and if colides with you, they hurts you. And other ones will shoot you in a certain moment of their trayectory.
+This enemy is the first one in the game, he will have 2 main actions, move and shoot, some patrols just move around the screen and if collides with you, they hurts you. And other ones will shoot you in a certain moment of their trayectory.
 
 ![Drone](https://i.imgur.com/3ZnsZoB.png)
 
