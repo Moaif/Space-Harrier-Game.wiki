@@ -11,9 +11,9 @@ The proyect  starts with a class Module.h which is used as interface for all the
 * PostUpdate()
 * CleanUp() 
 
-Functions to call from each module in a row from the list of modules which is stored in the Application class. This class Application will serve as a global access to all modules. Finally we have the Main script,which is the responsable to keep all things working, it starts the application with all the modules, and mantains the code working flow, until it ends, or and unespected error happends.
+Functions to call from each module in a row from the list of modules which is stored in the Application class. This class Application will serve as a global access to all modules. Finally we have the Main script,which is the responsable to keep all things working, it starts the application with all the modules, and mantains the code flow working, until it ends, or and unespected error happends.
 
-Also I have some aditional classes/scripts for configuration(Global.h/cppcpp), and utlity as Animation.h, Point.h, Font.h/cpp, etc...
+Also I have some aditional classes/scripts for configuration(Global.h/cpp), and utility as Animation.h, Point.h, Font.h/cpp, etc...
 
 ## List of Modules
 
@@ -21,7 +21,7 @@ Also I have some aditional classes/scripts for configuration(Global.h/cppcpp), a
 On this module we manage all audio from the game, leaving some public function to loadFX, playFx or play/stop Music.
 
 ### Module Collision
-This module manage all collision on the game,thanks that all object in the game are child of the GameObject.h which contains a callback method which shall be notified when that object collides with another is an easy task. This module leaves  public just a method to add Collider.
+This module manage all collision on the game. Thanks that all object in the game are child of the GameObject.h which contains a callback method which shall be notified when that object collides with another is an easy task. This module leaves  public just a method to add Collider.
 
 ### Module Enemy
 This module stores prototypes of all enemies on the game, in order to instantiate them when requested. Also it manage all enemies calls behaviour, which means, the module  makes the calls from the Enemy.h interface over all the enemies actually  in the game(which are stored into a list in this module) with this call structure, the module manage all enemies, but each one of them do whatever the especific enemy should do from their especific script which inherits from Enemy.h interface. This module leaves public a method to get enemies by id, and a method to instantiate them.
