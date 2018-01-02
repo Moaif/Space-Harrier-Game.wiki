@@ -19,7 +19,7 @@ On this game, you have to avoid/destroy all obstacles comming to you. If you des
 ### Original
 [![Original](https://i.imgur.com/7QgaJ3V.png)](https://youtu.be/Ia9l6qCxayg?t=11)
 ### Mine
-[![Mine](https://i.imgur.com/ngkAGqQ.png)](https://youtu.be/93oocWbM7HU?t=2)
+[![Mine](https://i.imgur.com/BtIq32J.png)](https://youtu.be/DWs5byacVXc?t=10)
 
 ## Features
 
