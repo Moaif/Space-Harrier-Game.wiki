@@ -17,9 +17,9 @@ On this game, you have to avoid/destroy all obstacles comming to you. If you des
 ## Video
 
 ### Original
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Ia9l6qCxayg" frameborder="0" allowfullscreen></iframe>
+[![Original](https://i.imgur.com/7QgaJ3V.png)](https://youtu.be/Ia9l6qCxayg?t=11)
 ### Mine
-<iframe width="560" height="315" src="https://www.youtube.com/embed/93oocWbM7HU" frameborder="0" allowfullscreen></iframe>
+[![Mine](https://i.imgur.com/ngkAGqQ.png)](https://youtu.be/93oocWbM7HU?t=2)
 
 ## Features
 
